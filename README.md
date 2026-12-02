@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of ernestdefoe/ladder.** Not for installation: use [Packagist](https://packagist.org/packages/ernestdefoe/ladder) or the [upstream repository](https://github.com/ernestdefoe/ladder).
 
-**11** versions archived · Latest: [`1.6.2`](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.6.2) · License: `MIT` · Flarum: `^2.0`
+**0** versions archived · Latest: [`1.6.3`](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.6.3) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `1.0.0` | 2026-10-02 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.0.0) |
-| `1.1.0` | 2026-10-03 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.1.0) |
-| `1.1.1` | 2026-10-04 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.1.1) |
-| `1.2.0` | 2026-10-04 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.2.0) |
-| `1.3.0` | 2026-10-04 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.3.0) |
-| `1.4.0` | 2026-10-04 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.4.0) |
-| `1.4.1` | 2026-11-02 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.4.1) |
-| `1.5.0` | 2026-11-03 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.5.0) |
-| `1.6.0` | 2026-11-11 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.6.0) |
-| `1.6.1` | 2026-11-19 | `^2.0` | [Browse](https://github.com/flarchive/ernestdefoe-ladder/tree/archive/v1.6.1) |
-
-[View all 11 versions](https://github.com/flarchive/ernestdefoe-ladder/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/ernestdefoe-ladder.json](https://github.com/flarchive/archive-index/blob/main/packages/ernestdefoe-ladder.json)
 
